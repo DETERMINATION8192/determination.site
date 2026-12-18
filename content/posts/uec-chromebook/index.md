@@ -6,7 +6,7 @@ summary = "Chromebookを限界まで使い倒す"
 categories = ["UEC"]
 tags = ["Chromebook"]
 +++
-この記事は[UEC Advent Calendar 2026](https://adventar.org/calendars/12888) 17日目の記事です
+この記事は[UEC Advent Calendar 2026](https://adventar.org/calendars/12888) 17日目の記事です。
 
 ## はじめに
 
